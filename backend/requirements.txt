@@ -1,0 +1,22 @@
+# NUTRIVA backend dependencies
+# Version RANGES (not hard pins) so pip picks the newest patched release with
+# wheels for your Python — this keeps install clean on Python 3.14. Upper bounds
+# stop a surprise major version from breaking the prototype.
+
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+sqlalchemy>=2.0.43,<2.1
+pydantic>=2.11,<3.0
+pydantic-settings>=2.7,<3.0
+python-multipart>=0.0.20     # form/file uploads (used from Phase 4 onward)
+bcrypt>=4.3,<5.0             # password hashing (used directly, no passlib layer)
+pyjwt>=2.10,<3.0            # JWT access tokens
+email-validator>=2.2        # EmailStr validation
+pymupdf>=1.24               # PDF text extraction (medical reports, Phase 4)
+psycopg[binary]>=3.2        # PostgreSQL driver for deployment (unused with SQLite)
+rapidocr>=3.4,<4            # offline OCR for scanned reports / photos (models bundled)
+onnxruntime>=1.20           # runs the OCR model on CPU
+
+# --- dev / test ---
+pytest>=8.3
+httpx>=0.28                 # FastAPI TestClient transport + Gemini REST calls

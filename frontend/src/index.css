@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   NUTRIVA design tokens  (Tailwind v4 CSS-first @theme)
+   Light, clean health-app aesthetic. Colour is used SEMANTICALLY, never
+   decoratively - see the mapping below. Token names are semantic on purpose so
+   markup reads as intent (bg-health, text-attention) not as raw hues.
+   ============================================================================ */
+@theme {
+  /* --- Surfaces: light, calm, clinical (health-app convention) --- */
+  --color-canvas: #f4f7f5; /* app background - soft green-grey */
+  --color-surface: #ffffff; /* cards, panels */
+  --color-elevated: #eef3f0; /* chips, inputs, hover, active nav */
+  --color-line: #e3e9e5; /* subtle borders */
+  --color-line-strong: #cfd8d3; /* dividers, ring tracks */
+
+  /* --- Text --- */
+  --color-ink: #0f1d16; /* primary text */
+  --color-ink-secondary: #4a5a52; /* supporting text */
+  --color-ink-muted: #7d8b84; /* labels, meta */
+
+  /* --- Semantic accents (chosen for contrast on white, WCAG AA for text) --- */
+  --color-brand: #16a34a; /* NUTRIVA green - brand, progress, Adaptive Recovery */
+  --color-mint: #0d9488; /* nutrition (teal) */
+  --color-health: #2563eb; /* health profile / medical signals (blue) */
+  --color-attention: #d97706; /* missed targets / needs attention (amber) */
+  --color-danger: #dc2626; /* safety warnings, allergens, errors */
+
+  /* Ink that sits ON a solid brand fill */
+  --color-on-brand: #ffffff;
+
+  /* --- Elevation --- */
+  --shadow-card: 0 1px 2px rgb(16 40 28 / 0.04), 0 4px 16px -6px rgb(16 40 28 / 0.08);
+  --shadow-pop: 0 24px 60px -12px rgb(16 40 28 / 0.28);
+
+/* --- Typography --- */
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* --- Radii (per spec: controls 10, cards 16, feature 20, pills full) --- */
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-feature: 20px;
+  --radius-pill: 999px;
+}
+
+/* ============================================================================
+   Base layer
+   ============================================================================ */
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-canvas);
+    /* A single, restrained glow - premium without gradients everywhere. */
+    background-image: radial-gradient(
+      1100px 520px at 50% -12%,
+      color-mix(in oklab, var(--color-brand) 9%, transparent),
+      transparent 70%
+    );
+    background-attachment: fixed;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Accessible, on-brand focus ring for keyboard users only. */
+  :focus-visible {
+    outline: 2px solid color-mix(in oklab, var(--color-brand) 70%, transparent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-brand) 30%, transparent);
+    color: var(--color-ink);
+  }
+}
+
+/* ============================================================================
+   Small, reusable primitives used across components
+   ============================================================================ */
+@layer components {
+  /* Uppercase micro-label used above metrics and section titles. */
+  .eyebrow {
+    font-size: 0.6875rem;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ink-muted);
+    font-weight: 500;
+  }
+
+  /* Big metric numbers: tabular so columns align, tight tracking. */
+  .metric {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+}
+
+/* Reduced-motion respect (spec §27 wants subtle, not intrusive, motion). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Pop-up entrance used by <Modal>. */
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

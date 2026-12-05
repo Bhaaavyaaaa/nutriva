@@ -1,0 +1,22 @@
+# Render deployment blueprint for the NUTRIVA backend.
+# In Render: New -> Blueprint -> point at this repo. Set the env vars below.
+services:
+  - type: web
+    name: nutriva-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: NUTRIVA_ENVIRONMENT
+        value: production      # refuses to start with the default secret key
+      - key: NUTRIVA_SECRET_KEY
+        generateValue: true
+      - key: NUTRIVA_CORS_ORIGINS
+        sync: false            # set to your Vercel URL, e.g. https://nutriva.vercel.app
+      - key: NUTRIVA_DATABASE_URL
+        sync: false            # set to a managed Postgres URL for persistence
+      - key: GEMINI_API_KEY
+        sync: false            # optional; blank = deterministic fallbacks

@@ -1,0 +1,2093 @@
+[
+  {
+    "id": "f001",
+    "name": "Cooked white rice",
+    "calories": 205,
+    "protein": 4.3,
+    "carbohydrates": 45,
+    "fat": 0.4,
+    "fiber": 0.6,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "refined_carb",
+      "high_gi",
+      "staple"
+    ]
+  },
+  {
+    "id": "f002",
+    "name": "Cooked brown rice",
+    "calories": 216,
+    "protein": 5.0,
+    "carbohydrates": 45,
+    "fat": 1.8,
+    "fiber": 3.5,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "whole_grain",
+      "high_fiber",
+      "low_gi",
+      "staple"
+    ]
+  },
+  {
+    "id": "f003",
+    "name": "Roti / chapati (whole wheat)",
+    "calories": 120,
+    "protein": 3.5,
+    "carbohydrates": 22,
+    "fat": 3.0,
+    "fiber": 3.2,
+    "serving_size": "1 medium",
+    "serving_grams": 40,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "whole_grain",
+      "high_fiber",
+      "staple"
+    ]
+  },
+  {
+    "id": "f004",
+    "name": "Plain paratha",
+    "calories": 260,
+    "protein": 5.5,
+    "carbohydrates": 36,
+    "fat": 10.5,
+    "fiber": 3.5,
+    "serving_size": "1 medium",
+    "serving_grams": 80,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "refined_carb",
+      "fried",
+      "high_sat_fat"
+    ]
+  },
+  {
+    "id": "f005",
+    "name": "Cooked oats",
+    "calories": 150,
+    "protein": 5.0,
+    "carbohydrates": 27,
+    "fat": 3.0,
+    "fiber": 4.0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "whole_grain",
+      "high_fiber",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f006",
+    "name": "Poha (flattened rice)",
+    "calories": 180,
+    "protein": 3.0,
+    "carbohydrates": 38,
+    "fat": 3.5,
+    "fiber": 1.5,
+    "serving_size": "1 cup",
+    "serving_grams": 120,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "refined_carb",
+      "staple"
+    ]
+  },
+  {
+    "id": "f007",
+    "name": "Idli",
+    "calories": 116,
+    "protein": 4.0,
+    "carbohydrates": 24,
+    "fat": 0.4,
+    "fiber": 1.5,
+    "serving_size": "2 pieces",
+    "serving_grams": 120,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fermented",
+      "low_fat",
+      "staple"
+    ]
+  },
+  {
+    "id": "f008",
+    "name": "Plain dosa",
+    "calories": 168,
+    "protein": 4.0,
+    "carbohydrates": 28,
+    "fat": 4.0,
+    "fiber": 1.5,
+    "serving_size": "1 medium",
+    "serving_grams": 100,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fermented",
+      "staple"
+    ]
+  },
+  {
+    "id": "f009",
+    "name": "Whole wheat bread",
+    "calories": 160,
+    "protein": 7.0,
+    "carbohydrates": 28,
+    "fat": 2.0,
+    "fiber": 4.0,
+    "serving_size": "2 slices",
+    "serving_grams": 60,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "whole_grain",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f010",
+    "name": "White bread",
+    "calories": 160,
+    "protein": 5.0,
+    "carbohydrates": 30,
+    "fat": 2.0,
+    "fiber": 1.2,
+    "serving_size": "2 slices",
+    "serving_grams": 60,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "refined_carb",
+      "high_gi"
+    ]
+  },
+  {
+    "id": "f011",
+    "name": "Quinoa cooked",
+    "calories": 222,
+    "protein": 8.1,
+    "carbohydrates": 39,
+    "fat": 3.6,
+    "fiber": 5.2,
+    "serving_size": "1 cup",
+    "serving_grams": 185,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "whole_grain",
+      "high_fiber",
+      "high_protein",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f012",
+    "name": "Millet (bajra) roti",
+    "calories": 120,
+    "protein": 3.4,
+    "carbohydrates": 22,
+    "fat": 1.2,
+    "fiber": 3.4,
+    "serving_size": "1 medium",
+    "serving_grams": 50,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "whole_grain",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f013",
+    "name": "Cornflakes",
+    "calories": 110,
+    "protein": 2.0,
+    "carbohydrates": 24,
+    "fat": 0.2,
+    "fiber": 0.8,
+    "serving_size": "1 cup",
+    "serving_grams": 30,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "refined_carb",
+      "high_gi",
+      "high_sugar"
+    ]
+  },
+  {
+    "id": "f014",
+    "name": "Pasta cooked",
+    "calories": 200,
+    "protein": 7.0,
+    "carbohydrates": 40,
+    "fat": 1.2,
+    "fiber": 2.5,
+    "serving_size": "1 cup",
+    "serving_grams": 140,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "refined_carb"
+    ]
+  },
+  {
+    "id": "f015",
+    "name": "Cooked toor dal",
+    "calories": 200,
+    "protein": 11.0,
+    "carbohydrates": 32,
+    "fat": 1.0,
+    "fiber": 8.0,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f016",
+    "name": "Cooked moong dal",
+    "calories": 190,
+    "protein": 14.0,
+    "carbohydrates": 30,
+    "fat": 0.8,
+    "fiber": 10.0,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f017",
+    "name": "Cooked chana (chickpeas)",
+    "calories": 269,
+    "protein": 14.5,
+    "carbohydrates": 45,
+    "fat": 4.2,
+    "fiber": 12.5,
+    "serving_size": "1 cup",
+    "serving_grams": 164,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f018",
+    "name": "Rajma (kidney beans)",
+    "calories": 225,
+    "protein": 15.3,
+    "carbohydrates": 40,
+    "fat": 0.9,
+    "fiber": 13.1,
+    "serving_size": "1 cup",
+    "serving_grams": 177,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f019",
+    "name": "Cooked masoor dal",
+    "calories": 230,
+    "protein": 18.0,
+    "carbohydrates": 40,
+    "fat": 0.8,
+    "fiber": 15.6,
+    "serving_size": "1 cup",
+    "serving_grams": 198,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f020",
+    "name": "Black chana (kala chana)",
+    "calories": 250,
+    "protein": 13.0,
+    "carbohydrates": 43,
+    "fat": 3.5,
+    "fiber": 11.0,
+    "serving_size": "1 cup",
+    "serving_grams": 160,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f021",
+    "name": "Green peas cooked",
+    "calories": 134,
+    "protein": 8.6,
+    "carbohydrates": 25,
+    "fat": 0.4,
+    "fiber": 8.8,
+    "serving_size": "1 cup",
+    "serving_grams": 160,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_fiber",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "f022",
+    "name": "Soybean cooked",
+    "calories": 298,
+    "protein": 28.6,
+    "carbohydrates": 17,
+    "fat": 15.4,
+    "fiber": 10.3,
+    "serving_size": "1 cup",
+    "serving_grams": 172,
+    "dietary_type": "vegan",
+    "allergens": [
+      "soy"
+    ],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_iron",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f023",
+    "name": "Sprouted moong",
+    "calories": 125,
+    "protein": 10.0,
+    "carbohydrates": 21,
+    "fat": 0.8,
+    "fiber": 6.0,
+    "serving_size": "1 cup",
+    "serving_grams": 104,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f024",
+    "name": "Paneer",
+    "calories": 265,
+    "protein": 18.0,
+    "carbohydrates": 3.4,
+    "fat": 20.8,
+    "fiber": 0,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "dairy",
+      "high_sat_fat",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f025",
+    "name": "Low-fat paneer",
+    "calories": 150,
+    "protein": 20.0,
+    "carbohydrates": 3.5,
+    "fat": 6.0,
+    "fiber": 0,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "dairy",
+      "lean",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f026",
+    "name": "Plain curd (dahi)",
+    "calories": 150,
+    "protein": 8.5,
+    "carbohydrates": 11,
+    "fat": 8.0,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 245,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "probiotic",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f027",
+    "name": "Low-fat yogurt",
+    "calories": 110,
+    "protein": 10.0,
+    "carbohydrates": 12,
+    "fat": 2.5,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 245,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "lean",
+      "high_protein",
+      "probiotic",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f028",
+    "name": "Milk (full fat)",
+    "calories": 150,
+    "protein": 8.0,
+    "carbohydrates": 12,
+    "fat": 8.0,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "high_sat_fat",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f029",
+    "name": "Skim milk",
+    "calories": 83,
+    "protein": 8.3,
+    "carbohydrates": 12,
+    "fat": 0.2,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "lean",
+      "high_protein",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f030",
+    "name": "Tofu",
+    "calories": 144,
+    "protein": 15.8,
+    "carbohydrates": 2.3,
+    "fat": 8.7,
+    "fiber": 2.3,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "vegan",
+    "allergens": [
+      "soy"
+    ],
+    "tags": [
+      "high_protein",
+      "plant_protein",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f031",
+    "name": "Cheese (cheddar)",
+    "calories": 120,
+    "protein": 7.0,
+    "carbohydrates": 0.4,
+    "fat": 10.0,
+    "fiber": 0,
+    "serving_size": "30 g",
+    "serving_grams": 30,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "high_sat_fat",
+      "high_sodium",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f032",
+    "name": "Buttermilk (chaas)",
+    "calories": 98,
+    "protein": 8.1,
+    "carbohydrates": 12,
+    "fat": 2.2,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 245,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "lean",
+      "low_fat",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f033",
+    "name": "Boiled egg",
+    "calories": 78,
+    "protein": 6.3,
+    "carbohydrates": 0.6,
+    "fat": 5.3,
+    "fiber": 0,
+    "serving_size": "1 large",
+    "serving_grams": 50,
+    "dietary_type": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "tags": [
+      "high_protein",
+      "complete_protein",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f034",
+    "name": "Egg white",
+    "calories": 34,
+    "protein": 7.2,
+    "carbohydrates": 0.5,
+    "fat": 0.1,
+    "fiber": 0,
+    "serving_size": "2 whites",
+    "serving_grams": 66,
+    "dietary_type": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "tags": [
+      "high_protein",
+      "lean",
+      "low_fat",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f035",
+    "name": "Egg omelette",
+    "calories": 220,
+    "protein": 13.0,
+    "carbohydrates": 2.0,
+    "fat": 17.0,
+    "fiber": 0,
+    "serving_size": "2 eggs",
+    "serving_grams": 120,
+    "dietary_type": "egg",
+    "allergens": [
+      "eggs",
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "high_sat_fat",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f036",
+    "name": "Grilled chicken breast",
+    "calories": 165,
+    "protein": 31.0,
+    "carbohydrates": 0,
+    "fat": 3.6,
+    "fiber": 0,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "nonveg",
+    "allergens": [],
+    "tags": [
+      "high_protein",
+      "lean",
+      "complete_protein",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f037",
+    "name": "Chicken curry",
+    "calories": 290,
+    "protein": 26.0,
+    "carbohydrates": 8,
+    "fat": 17.0,
+    "fiber": 1.5,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "high_sat_fat",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f038",
+    "name": "Fish (rohu) curry",
+    "calories": 215,
+    "protein": 22.0,
+    "carbohydrates": 5,
+    "fat": 11.0,
+    "fiber": 1.0,
+    "serving_size": "1 cup",
+    "serving_grams": 220,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "fish"
+    ],
+    "tags": [
+      "high_protein",
+      "omega3",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f039",
+    "name": "Grilled salmon",
+    "calories": 208,
+    "protein": 20.0,
+    "carbohydrates": 0,
+    "fat": 13.0,
+    "fiber": 0,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "fish"
+    ],
+    "tags": [
+      "high_protein",
+      "omega3",
+      "healthy_fat",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f040",
+    "name": "Prawns cooked",
+    "calories": 99,
+    "protein": 24.0,
+    "carbohydrates": 0.2,
+    "fat": 0.3,
+    "fiber": 0,
+    "serving_size": "100 g",
+    "serving_grams": 100,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "shellfish"
+    ],
+    "tags": [
+      "high_protein",
+      "lean",
+      "vitamin_b12",
+      "high_purine"
+    ]
+  },
+  {
+    "id": "f041",
+    "name": "Mutton curry",
+    "calories": 360,
+    "protein": 25.0,
+    "carbohydrates": 6,
+    "fat": 26.0,
+    "fiber": 1.0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "nonveg",
+    "allergens": [],
+    "tags": [
+      "high_protein",
+      "high_sat_fat",
+      "high_iron",
+      "vitamin_b12",
+      "high_purine"
+    ]
+  },
+  {
+    "id": "f042",
+    "name": "Egg curry",
+    "calories": 240,
+    "protein": 13.0,
+    "carbohydrates": 8,
+    "fat": 17.0,
+    "fiber": 1.5,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "tags": [
+      "high_protein",
+      "high_sat_fat",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f043",
+    "name": "Tandoori chicken",
+    "calories": 250,
+    "protein": 33.0,
+    "carbohydrates": 3,
+    "fat": 11.0,
+    "fiber": 0.5,
+    "serving_size": "150 g",
+    "serving_grams": 150,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "lean",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f044",
+    "name": "Palak (spinach) cooked",
+    "calories": 41,
+    "protein": 5.3,
+    "carbohydrates": 6.8,
+    "fat": 0.5,
+    "fiber": 4.3,
+    "serving_size": "1 cup",
+    "serving_grams": 180,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "leafy_green",
+      "high_iron",
+      "high_fiber",
+      "low_sodium",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f045",
+    "name": "Methi (fenugreek) cooked",
+    "calories": 50,
+    "protein": 4.5,
+    "carbohydrates": 7.0,
+    "fat": 0.8,
+    "fiber": 4.5,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "leafy_green",
+      "high_iron",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f046",
+    "name": "Mixed vegetable sabzi",
+    "calories": 120,
+    "protein": 4.0,
+    "carbohydrates": 16,
+    "fat": 5.0,
+    "fiber": 5.0,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f047",
+    "name": "Bhindi (okra) sabzi",
+    "calories": 90,
+    "protein": 3.0,
+    "carbohydrates": 12,
+    "fat": 4.0,
+    "fiber": 4.5,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f048",
+    "name": "Baingan bharta",
+    "calories": 110,
+    "protein": 3.0,
+    "carbohydrates": 13,
+    "fat": 6.0,
+    "fiber": 5.0,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f049",
+    "name": "Broccoli steamed",
+    "calories": 55,
+    "protein": 3.7,
+    "carbohydrates": 11,
+    "fat": 0.6,
+    "fiber": 5.1,
+    "serving_size": "1 cup",
+    "serving_grams": 156,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f050",
+    "name": "Carrot",
+    "calories": 52,
+    "protein": 1.2,
+    "carbohydrates": 12,
+    "fat": 0.3,
+    "fiber": 3.6,
+    "serving_size": "1 cup",
+    "serving_grams": 128,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f051",
+    "name": "Cauliflower sabzi",
+    "calories": 100,
+    "protein": 3.0,
+    "carbohydrates": 12,
+    "fat": 5.0,
+    "fiber": 4.0,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f052",
+    "name": "Beetroot cooked",
+    "calories": 74,
+    "protein": 2.8,
+    "carbohydrates": 17,
+    "fat": 0.3,
+    "fiber": 3.4,
+    "serving_size": "1 cup",
+    "serving_grams": 170,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_iron",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f053",
+    "name": "Tomato",
+    "calories": 32,
+    "protein": 1.6,
+    "carbohydrates": 7,
+    "fat": 0.4,
+    "fiber": 2.2,
+    "serving_size": "1 cup",
+    "serving_grams": 180,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "low_sodium",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f054",
+    "name": "Cucumber",
+    "calories": 16,
+    "protein": 0.7,
+    "carbohydrates": 3.8,
+    "fat": 0.1,
+    "fiber": 0.6,
+    "serving_size": "1 cup",
+    "serving_grams": 120,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "low_sodium",
+      "hydrating"
+    ]
+  },
+  {
+    "id": "f055",
+    "name": "Boiled potato",
+    "calories": 130,
+    "protein": 2.8,
+    "carbohydrates": 30,
+    "fat": 0.2,
+    "fiber": 2.5,
+    "serving_size": "1 medium",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_gi",
+      "staple"
+    ]
+  },
+  {
+    "id": "f056",
+    "name": "Sweet potato",
+    "calories": 112,
+    "protein": 2.0,
+    "carbohydrates": 26,
+    "fat": 0.1,
+    "fiber": 3.9,
+    "serving_size": "1 medium",
+    "serving_grams": 130,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f057",
+    "name": "Cabbage sabzi",
+    "calories": 80,
+    "protein": 2.5,
+    "carbohydrates": 11,
+    "fat": 3.5,
+    "fiber": 3.5,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f058",
+    "name": "Bottle gourd (lauki)",
+    "calories": 60,
+    "protein": 1.5,
+    "carbohydrates": 9,
+    "fat": 2.5,
+    "fiber": 3.0,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "low_sodium",
+      "hydrating",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f059",
+    "name": "Apple",
+    "calories": 95,
+    "protein": 0.5,
+    "carbohydrates": 25,
+    "fat": 0.3,
+    "fiber": 4.4,
+    "serving_size": "1 medium",
+    "serving_grams": 180,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_fiber",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f060",
+    "name": "Banana",
+    "calories": 105,
+    "protein": 1.3,
+    "carbohydrates": 27,
+    "fat": 0.4,
+    "fiber": 3.1,
+    "serving_size": "1 medium",
+    "serving_grams": 118,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_gi",
+      "high_potassium"
+    ]
+  },
+  {
+    "id": "f061",
+    "name": "Orange",
+    "calories": 62,
+    "protein": 1.2,
+    "carbohydrates": 15,
+    "fat": 0.2,
+    "fiber": 3.1,
+    "serving_size": "1 medium",
+    "serving_grams": 130,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "vitamin_c",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f062",
+    "name": "Papaya",
+    "calories": 62,
+    "protein": 0.7,
+    "carbohydrates": 16,
+    "fat": 0.4,
+    "fiber": 2.5,
+    "serving_size": "1 cup",
+    "serving_grams": 145,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f063",
+    "name": "Guava",
+    "calories": 68,
+    "protein": 2.6,
+    "carbohydrates": 14,
+    "fat": 1.0,
+    "fiber": 5.4,
+    "serving_size": "1 medium",
+    "serving_grams": 100,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_fiber",
+      "vitamin_c",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f064",
+    "name": "Pomegranate",
+    "calories": 144,
+    "protein": 3.0,
+    "carbohydrates": 33,
+    "fat": 2.0,
+    "fiber": 7.0,
+    "serving_size": "1 cup",
+    "serving_grams": 174,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_fiber",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f065",
+    "name": "Watermelon",
+    "calories": 46,
+    "protein": 0.9,
+    "carbohydrates": 12,
+    "fat": 0.2,
+    "fiber": 0.6,
+    "serving_size": "1 cup",
+    "serving_grams": 152,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "hydrating",
+      "high_gi"
+    ]
+  },
+  {
+    "id": "f066",
+    "name": "Grapes",
+    "calories": 104,
+    "protein": 1.1,
+    "carbohydrates": 27,
+    "fat": 0.2,
+    "fiber": 1.4,
+    "serving_size": "1 cup",
+    "serving_grams": 151,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_gi"
+    ]
+  },
+  {
+    "id": "f067",
+    "name": "Mango",
+    "calories": 99,
+    "protein": 1.4,
+    "carbohydrates": 25,
+    "fat": 0.6,
+    "fiber": 2.6,
+    "serving_size": "1 cup",
+    "serving_grams": 165,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_gi",
+      "vitamin_c"
+    ]
+  },
+  {
+    "id": "f068",
+    "name": "Dates",
+    "calories": 66,
+    "protein": 0.4,
+    "carbohydrates": 18,
+    "fat": 0.1,
+    "fiber": 1.6,
+    "serving_size": "3 pieces",
+    "serving_grams": 24,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_sugar",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f069",
+    "name": "Almonds",
+    "calories": 70,
+    "protein": 2.6,
+    "carbohydrates": 2.5,
+    "fat": 6.1,
+    "fiber": 1.5,
+    "serving_size": "10 pieces",
+    "serving_grams": 12,
+    "dietary_type": "vegan",
+    "allergens": [
+      "tree_nuts"
+    ],
+    "tags": [
+      "nuts_seeds",
+      "healthy_fat",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "f070",
+    "name": "Peanuts",
+    "calories": 170,
+    "protein": 7.3,
+    "carbohydrates": 4.9,
+    "fat": 14.0,
+    "fiber": 2.5,
+    "serving_size": "30 g",
+    "serving_grams": 30,
+    "dietary_type": "vegan",
+    "allergens": [
+      "peanuts"
+    ],
+    "tags": [
+      "nuts_seeds",
+      "high_protein",
+      "healthy_fat"
+    ]
+  },
+  {
+    "id": "f071",
+    "name": "Walnuts",
+    "calories": 98,
+    "protein": 2.3,
+    "carbohydrates": 2.1,
+    "fat": 9.5,
+    "fiber": 1.0,
+    "serving_size": "6 halves",
+    "serving_grams": 15,
+    "dietary_type": "vegan",
+    "allergens": [
+      "tree_nuts"
+    ],
+    "tags": [
+      "nuts_seeds",
+      "omega3",
+      "healthy_fat"
+    ]
+  },
+  {
+    "id": "f072",
+    "name": "Peanut butter",
+    "calories": 94,
+    "protein": 4.0,
+    "carbohydrates": 3.5,
+    "fat": 8.0,
+    "fiber": 0.9,
+    "serving_size": "1 tbsp",
+    "serving_grams": 16,
+    "dietary_type": "vegan",
+    "allergens": [
+      "peanuts"
+    ],
+    "tags": [
+      "nuts_seeds",
+      "high_protein",
+      "healthy_fat"
+    ]
+  },
+  {
+    "id": "f073",
+    "name": "Chia seeds",
+    "calories": 58,
+    "protein": 2.0,
+    "carbohydrates": 5.0,
+    "fat": 3.7,
+    "fiber": 4.1,
+    "serving_size": "1 tbsp",
+    "serving_grams": 12,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "nuts_seeds",
+      "omega3",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f074",
+    "name": "Flax seeds",
+    "calories": 55,
+    "protein": 1.9,
+    "carbohydrates": 3.0,
+    "fat": 4.3,
+    "fiber": 2.8,
+    "serving_size": "1 tbsp",
+    "serving_grams": 10,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "nuts_seeds",
+      "omega3",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f075",
+    "name": "Pumpkin seeds",
+    "calories": 90,
+    "protein": 4.5,
+    "carbohydrates": 3.0,
+    "fat": 7.5,
+    "fiber": 1.1,
+    "serving_size": "2 tbsp",
+    "serving_grams": 16,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "nuts_seeds",
+      "high_iron",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "f076",
+    "name": "Cashews",
+    "calories": 90,
+    "protein": 3.0,
+    "carbohydrates": 5.0,
+    "fat": 7.0,
+    "fiber": 0.6,
+    "serving_size": "10 pieces",
+    "serving_grams": 16,
+    "dietary_type": "vegan",
+    "allergens": [
+      "tree_nuts"
+    ],
+    "tags": [
+      "nuts_seeds",
+      "healthy_fat"
+    ]
+  },
+  {
+    "id": "f077",
+    "name": "Olive oil",
+    "calories": 119,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 13.5,
+    "fiber": 0,
+    "serving_size": "1 tbsp",
+    "serving_grams": 14,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "healthy_fat",
+      "fat"
+    ]
+  },
+  {
+    "id": "f078",
+    "name": "Ghee",
+    "calories": 123,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 14.0,
+    "fiber": 0,
+    "serving_size": "1 tbsp",
+    "serving_grams": 14,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "fat",
+      "high_sat_fat"
+    ]
+  },
+  {
+    "id": "f079",
+    "name": "Butter",
+    "calories": 102,
+    "protein": 0.1,
+    "carbohydrates": 0,
+    "fat": 11.5,
+    "fiber": 0,
+    "serving_size": "1 tbsp",
+    "serving_grams": 14,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "fat",
+      "high_sat_fat",
+      "high_sodium"
+    ]
+  },
+  {
+    "id": "f080",
+    "name": "Samosa",
+    "calories": 262,
+    "protein": 3.8,
+    "carbohydrates": 32,
+    "fat": 13.0,
+    "fiber": 2.0,
+    "serving_size": "1 piece",
+    "serving_grams": 100,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "fried",
+      "high_sat_fat",
+      "refined_carb"
+    ]
+  },
+  {
+    "id": "f081",
+    "name": "Potato chips",
+    "calories": 160,
+    "protein": 2.0,
+    "carbohydrates": 15,
+    "fat": 10.0,
+    "fiber": 1.2,
+    "serving_size": "30 g",
+    "serving_grams": 30,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fried",
+      "high_sodium",
+      "refined_carb"
+    ]
+  },
+  {
+    "id": "f082",
+    "name": "Biscuits (glucose)",
+    "calories": 150,
+    "protein": 2.0,
+    "carbohydrates": 24,
+    "fat": 5.0,
+    "fiber": 0.5,
+    "serving_size": "4 pieces",
+    "serving_grams": 32,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "refined_carb",
+      "high_sugar"
+    ]
+  },
+  {
+    "id": "f083",
+    "name": "Gulab jamun",
+    "calories": 300,
+    "protein": 4.0,
+    "carbohydrates": 45,
+    "fat": 12.0,
+    "fiber": 0.3,
+    "serving_size": "2 pieces",
+    "serving_grams": 100,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk",
+      "wheat_gluten"
+    ],
+    "tags": [
+      "high_sugar",
+      "high_sat_fat"
+    ]
+  },
+  {
+    "id": "f084",
+    "name": "Jalebi",
+    "calories": 300,
+    "protein": 2.0,
+    "carbohydrates": 50,
+    "fat": 11.0,
+    "fiber": 0.2,
+    "serving_size": "2 pieces",
+    "serving_grams": 60,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "high_sugar",
+      "fried"
+    ]
+  },
+  {
+    "id": "f085",
+    "name": "Pakora (mixed)",
+    "calories": 280,
+    "protein": 6.0,
+    "carbohydrates": 28,
+    "fat": 15.0,
+    "fiber": 3.0,
+    "serving_size": "4 pieces",
+    "serving_grams": 100,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fried",
+      "high_sat_fat"
+    ]
+  },
+  {
+    "id": "f086",
+    "name": "Instant noodles",
+    "calories": 350,
+    "protein": 7.0,
+    "carbohydrates": 50,
+    "fat": 14.0,
+    "fiber": 2.0,
+    "serving_size": "1 pack",
+    "serving_grams": 75,
+    "dietary_type": "vegan",
+    "allergens": [
+      "wheat_gluten"
+    ],
+    "tags": [
+      "refined_carb",
+      "high_sodium",
+      "fried"
+    ]
+  },
+  {
+    "id": "f087",
+    "name": "Namkeen (mixture)",
+    "calories": 150,
+    "protein": 3.5,
+    "carbohydrates": 15,
+    "fat": 9.0,
+    "fiber": 2.0,
+    "serving_size": "30 g",
+    "serving_grams": 30,
+    "dietary_type": "vegan",
+    "allergens": [
+      "peanuts"
+    ],
+    "tags": [
+      "fried",
+      "high_sodium"
+    ]
+  },
+  {
+    "id": "f088",
+    "name": "Soft drink (cola)",
+    "calories": 139,
+    "protein": 0,
+    "carbohydrates": 39,
+    "fat": 0,
+    "fiber": 0,
+    "serving_size": "1 can",
+    "serving_grams": 330,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "high_sugar",
+      "high_gi"
+    ]
+  },
+  {
+    "id": "f089",
+    "name": "Pizza slice",
+    "calories": 285,
+    "protein": 12.0,
+    "carbohydrates": 36,
+    "fat": 10.0,
+    "fiber": 2.5,
+    "serving_size": "1 slice",
+    "serving_grams": 107,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "refined_carb",
+      "high_sodium",
+      "high_sat_fat"
+    ]
+  },
+  {
+    "id": "f090",
+    "name": "Green tea",
+    "calories": 2,
+    "protein": 0,
+    "carbohydrates": 0.5,
+    "fat": 0,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "beverage",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f091",
+    "name": "Black coffee",
+    "calories": 2,
+    "protein": 0.3,
+    "carbohydrates": 0,
+    "fat": 0,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "beverage"
+    ]
+  },
+  {
+    "id": "f092",
+    "name": "Masala chai (with milk)",
+    "calories": 90,
+    "protein": 2.5,
+    "carbohydrates": 12,
+    "fat": 3.5,
+    "fiber": 0,
+    "serving_size": "1 cup",
+    "serving_grams": 180,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "beverage",
+      "dairy"
+    ]
+  },
+  {
+    "id": "f093",
+    "name": "Coconut water",
+    "calories": 46,
+    "protein": 1.7,
+    "carbohydrates": 9,
+    "fat": 0.5,
+    "fiber": 2.6,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "beverage",
+      "hydrating",
+      "high_potassium"
+    ]
+  },
+  {
+    "id": "f094",
+    "name": "Lassi (sweet)",
+    "calories": 180,
+    "protein": 6.0,
+    "carbohydrates": 28,
+    "fat": 5.0,
+    "fiber": 0,
+    "serving_size": "1 glass",
+    "serving_grams": 250,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "high_sugar",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f095",
+    "name": "Vegetable soup",
+    "calories": 90,
+    "protein": 3.0,
+    "carbohydrates": 15,
+    "fat": 2.0,
+    "fiber": 3.0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber",
+      "low_sodium"
+    ]
+  },
+  {
+    "id": "f096",
+    "name": "Vegetable upma",
+    "calories": 250,
+    "protein": 6.0,
+    "carbohydrates": 38,
+    "fat": 8.0,
+    "fiber": 3.0,
+    "serving_size": "1 cup",
+    "serving_grams": 180,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "staple",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f097",
+    "name": "Vegetable pulao",
+    "calories": 280,
+    "protein": 6.0,
+    "carbohydrates": 45,
+    "fat": 8.0,
+    "fiber": 3.0,
+    "serving_size": "1 cup",
+    "serving_grams": 180,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "staple",
+      "refined_carb"
+    ]
+  },
+  {
+    "id": "f098",
+    "name": "Chicken biryani",
+    "calories": 350,
+    "protein": 18.0,
+    "carbohydrates": 40,
+    "fat": 14.0,
+    "fiber": 2.0,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "high_protein",
+      "refined_carb",
+      "high_sat_fat",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f099",
+    "name": "Rajma chawal",
+    "calories": 400,
+    "protein": 15.0,
+    "carbohydrates": 70,
+    "fat": 6.0,
+    "fiber": 12.0,
+    "serving_size": "1 plate",
+    "serving_grams": 300,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_fiber",
+      "high_protein",
+      "staple"
+    ]
+  },
+  {
+    "id": "f100",
+    "name": "Chole bhature",
+    "calories": 650,
+    "protein": 15.0,
+    "carbohydrates": 80,
+    "fat": 28.0,
+    "fiber": 10.0,
+    "serving_size": "1 plate",
+    "serving_grams": 300,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "fried",
+      "high_sat_fat",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "f101",
+    "name": "Moong dal khichdi",
+    "calories": 220,
+    "protein": 9.0,
+    "carbohydrates": 38,
+    "fat": 3.0,
+    "fiber": 6.0,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_fiber",
+      "staple",
+      "low_gi"
+    ]
+  },
+  {
+    "id": "f102",
+    "name": "Sambar",
+    "calories": 150,
+    "protein": 7.0,
+    "carbohydrates": 22,
+    "fat": 3.0,
+    "fiber": 6.0,
+    "serving_size": "1 cup",
+    "serving_grams": 240,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_fiber",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "f103",
+    "name": "Curd rice",
+    "calories": 250,
+    "protein": 7.0,
+    "carbohydrates": 38,
+    "fat": 7.0,
+    "fiber": 1.5,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "veg",
+    "allergens": [
+      "milk"
+    ],
+    "tags": [
+      "dairy",
+      "staple",
+      "probiotic",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f104",
+    "name": "Vegetable sandwich",
+    "calories": 250,
+    "protein": 8.0,
+    "carbohydrates": 38,
+    "fat": 7.0,
+    "fiber": 4.0,
+    "serving_size": "1 whole",
+    "serving_grams": 150,
+    "dietary_type": "veg",
+    "allergens": [
+      "wheat_gluten",
+      "milk"
+    ],
+    "tags": [
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f105",
+    "name": "Fruit salad",
+    "calories": 120,
+    "protein": 1.5,
+    "carbohydrates": 30,
+    "fat": 0.5,
+    "fiber": 4.5,
+    "serving_size": "1 cup",
+    "serving_grams": 200,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "fruit",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f106",
+    "name": "Sprout salad",
+    "calories": 150,
+    "protein": 9.0,
+    "carbohydrates": 24,
+    "fat": 2.0,
+    "fiber": 7.0,
+    "serving_size": "1 cup",
+    "serving_grams": 150,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron"
+    ]
+  },
+  {
+    "id": "f107",
+    "name": "Grilled fish tikka",
+    "calories": 230,
+    "protein": 28.0,
+    "carbohydrates": 4,
+    "fat": 11.0,
+    "fiber": 0.5,
+    "serving_size": "150 g",
+    "serving_grams": 150,
+    "dietary_type": "nonveg",
+    "allergens": [
+      "fish"
+    ],
+    "tags": [
+      "high_protein",
+      "lean",
+      "omega3",
+      "vitamin_d",
+      "vitamin_b12"
+    ]
+  },
+  {
+    "id": "f108",
+    "name": "Boiled corn",
+    "calories": 132,
+    "protein": 5.0,
+    "carbohydrates": 29,
+    "fat": 1.8,
+    "fiber": 3.6,
+    "serving_size": "1 cup",
+    "serving_grams": 165,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "vegetable",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "f109",
+    "name": "Roasted chana",
+    "calories": 120,
+    "protein": 6.0,
+    "carbohydrates": 18,
+    "fat": 2.0,
+    "fiber": 5.0,
+    "serving_size": "30 g",
+    "serving_grams": 30,
+    "dietary_type": "vegan",
+    "allergens": [],
+    "tags": [
+      "legume",
+      "high_protein",
+      "high_fiber",
+      "high_iron"
+    ]
+  }
+]
