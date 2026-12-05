@@ -36,6 +36,8 @@ class Settings(BaseSettings):
 
     # --- CORS ---
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
+    # Any Vercel deployment of the frontend may call the API directly too.
+    cors_origin_regex: str = r"https://[a-z0-9-]+\.vercel\.app"
 
     # --- AI (Gemini) - optional; deterministic fallbacks run when unset ---
     # These two are documented (README, .env.example, render.yaml) WITHOUT the

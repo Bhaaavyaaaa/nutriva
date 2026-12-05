@@ -1,4 +1,4 @@
-import { ApiError, request, tokenStore } from "@/services/api";
+import { API_BASE_URL, ApiError, request, tokenStore } from "@/services/api";
 
 export interface Finding {
   id: number;
@@ -47,8 +47,7 @@ export interface ReportDetail extends ReportSummary {
   other_values: OtherValue[];
 }
 
-const BASE =
-  import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000/api";
+const BASE = API_BASE_URL;
 
 export const medicalService = {
   list: () => request<ReportSummary[]>("/medical-reports"),

@@ -6,8 +6,12 @@
  * the README). Every call goes through `request`, so auth + errors are uniform.
  */
 
-const BASE_URL =
-  import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000/api";
+// Local dev talks to the backend directly; the deployed site calls its own
+// /api path, which vercel.json forwards to the Render backend (no CORS needed).
+export const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ??
+  (import.meta.env.PROD ? "/api" : "http://localhost:8000/api");
+const BASE_URL = API_BASE_URL;
 
 const TOKEN_KEY = "nutriva.token";
 
